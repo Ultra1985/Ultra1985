@@ -1,0 +1,67 @@
+
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-telemetry
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Fetch GitHub contribution data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_contributions.py
+
+      - name: Generate telemetry
+        run: python scripts/generate_telemetry.py
+
+      - name: Validate JSON data
+        run: python -m json.tool data/contributions.json > /dev/null
+
+      - name: Validate SVG assets
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          for path in sorted(Path("assets").rglob("*.svg")):
+              ET.parse(path)
+              print(f"Validated: {path}")
+          PY
+
+      - name: Commit updated telemetry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/contributions.json
+          git add assets/activity/github-telemetry.svg
+
+          git diff --cached --check
+
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+          else
+            git commit -m "chore: update GitHub profile telemetry"
+            git push
+          fi

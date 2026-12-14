@@ -1,0 +1,24 @@
+{
+  "username": "Ultra1985",
+  "name": "Rishikesh Kumar",
+  "public_repositories": 21,
+  "followers": 2,
+  "following": 6,
+  "external_merged_prs": 1,
+  "external_repositories": 1,
+  "search_truncated": false,
+  "repositories": [
+    "jwzhu-maker/issue-tracker"
+  ],
+  "recent_contributions": [
+    {
+      "repository": "jwzhu-maker/issue-tracker",
+      "number": 115,
+      "title": "fix: preserve native browser shortcuts for Ctrl/Cmd+R and N",
+      "url": "https://github.com/jwzhu-maker/issue-tracker/pull/115",
+      "status": "MERGED",
+      "updated_at": "2026-12-14T17:27:45Z"
+    }
+  ],
+  "updated_at": "2026-12-14T18:02:25.339427+00:00"
+}
