@@ -76,6 +76,17 @@ $$
 `PyTorch` `NumPy` `Scientific Computing` `Experimental ML`
 
 ---
+### NIM/UNIX — Computational Research Environment
+
+<div align="center">
+
+<img src="./assets/research/unix-console.svg"
+     width="100%"
+     alt="Retro UNIX scientific research console"/>
+
+</div>
+
+---
 
 ## `04` // Open-Source Engineering
 
