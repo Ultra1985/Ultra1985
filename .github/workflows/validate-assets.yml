@@ -1,0 +1,56 @@
+
+name: Validate Profile Assets
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate Python syntax
+        run: python -m compileall -q scripts
+
+      - name: Validate SVG and JSON files
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          for path in sorted(Path("assets").rglob("*.svg")):
+              ET.parse(path)
+              print(f"SVG valid: {path}")
+
+          for path in sorted(Path("data").rglob("*.json")):
+              json.loads(path.read_text(encoding="utf-8"))
+              print(f"JSON valid: {path}")
+
+          required = [
+              Path("README.md"),
+              Path("assets/neural/cognitive-network.svg"),
+              Path("assets/research/unix-console.svg"),
+              Path("assets/activity/github-telemetry.svg"),
+          ]
+
+          for path in required:
+              if not path.is_file():
+                  raise FileNotFoundError(path)
+
+          print("All profile asset checks passed.")
+          PY
