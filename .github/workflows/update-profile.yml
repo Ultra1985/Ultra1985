@@ -34,6 +34,10 @@ jobs:
 
       - name: Generate telemetry
         run: python scripts/generate_telemetry.py
+            - name: Generate repository constellation
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_constellation.py
 
       - name: Validate JSON data
         run: python -m json.tool data/contributions.json > /dev/null

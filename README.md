@@ -139,6 +139,66 @@ engineering:
 
 ---
 
+## `06` // Neural Intelligence Engine
+
+<div align="center">
+
+<img src="./assets/neural/cognitive-brain.svg"
+     width="100%"
+     alt="Animated 3D cognitive neural structure"/>
+
+</div>
+
+<details>
+<summary><b>Inspect computational architecture</b></summary>
+
+```yaml
+engine: Cognitive Intelligence
+renderer: Procedural 3D Projection
+geometry: Neural-Inspired Topology
+animation: Continuous Rotation
+environment: NIM/UNIX
+```
+
+Procedural visualization of brain-inspired computational
+structures using mathematical projection and animated SVG.
+
+</details>
+
+---
+
+## `07` // Repository Constellation
+
+<div align="center">
+
+<img src="./assets/activity/repository-constellation.svg"
+     width="100%"
+     alt="GitHub repository constellation"/>
+
+</div>
+
+A dynamic visualization of my public GitHub repositories,
+grouped by programming language and weighted by star count.
+
+`GitHub REST API` · `Network Visualization` · `Automated Updates`
+
+---
+
+## `08` // ASCII Intelligence
+
+<div align="center">
+
+<img src="./assets/neural/ascii-intelligence.svg"
+     width="100%"
+     alt="Animated ASCII neural intelligence"/>
+
+</div>
+
+`ASCII Rasterization` · `3D Projection` · `Depth-Based Shading`
+
+---
+
+
 ## `06` // Research Philosophy
 
 $$

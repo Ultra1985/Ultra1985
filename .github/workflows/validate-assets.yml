@@ -46,6 +46,9 @@ jobs:
               Path("assets/neural/cognitive-network.svg"),
               Path("assets/research/unix-console.svg"),
               Path("assets/activity/github-telemetry.svg"),
+              Path("assets/neural/cognitive-brain.svg"),
+              Path("assets/activity/repository-constellation.svg"),
+              Path("assets/neural/ascii-intelligence.svg"),
           ]
 
           for path in required:
