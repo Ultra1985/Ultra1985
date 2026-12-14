@@ -199,7 +199,7 @@ grouped by programming language and weighted by star count.
 ---
 
 
-## `06` // Research Philosophy
+## `09` // Research Philosophy
 
 $$
 \theta^*=\arg\min_\theta \mathcal{L}(f_\theta(x),y)
