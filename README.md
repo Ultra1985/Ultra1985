@@ -98,6 +98,19 @@ bug fixes, testing, and technical collaboration.
 | [issue-tracker](https://github.com/jwzhu-maker/issue-tracker) | [PR #115 — Native browser shortcut compatibility](https://github.com/jwzhu-maker/issue-tracker/pull/115) | Merged |
 
 ---
+### GitHub Intelligence — Live Contribution Telemetry
+
+<div align="center">
+
+<img src="./assets/activity/github-telemetry.svg"
+     width="100%"
+     alt="GitHub contribution telemetry"/>
+
+</div>
+
+*Public contribution statistics retrieved from the GitHub API.*
+
+---
 
 ## `05` // Computational Environment
 
