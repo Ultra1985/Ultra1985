@@ -41,7 +41,7 @@ jobs:
               json.loads(path.read_text(encoding="utf-8"))
               print(f"JSON valid: {path}")
 
-           required = [
+          required = [
               Path("README.md"),
               Path("assets/neural/cognitive-network.svg"),
               Path("assets/research/unix-console.svg"),
