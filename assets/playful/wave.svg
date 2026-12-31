@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150"><title>Thanks for stopping by</title>
+<path fill="#7dd3fc" fill-opacity=".55"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 70C250 20 450 120 700 60S950 40 1000 70V150H0Z;M0 60C250 110 450 20 700 80S950 90 1000 60V150H0Z;M0 70C250 20 450 120 700 60S950 40 1000 70V150H0Z"/></path>
+<path fill="#ff5c8a" fill-opacity=".5"><animate attributeName="d" dur="4.5s" repeatCount="indefinite" values="M0 95C200 65 420 125 650 90S900 75 1000 100V150H0Z;M0 90C200 125 420 65 650 100S900 115 1000 90V150H0Z;M0 95C200 65 420 125 650 90S900 75 1000 100V150H0Z"/></path>
+<text x="500" y="132" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#2b2350">Thanks for stopping by! Let's build something fun.</text></svg>

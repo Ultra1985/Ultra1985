@@ -31,13 +31,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_contributions.py
 
-      - name: Generate telemetry
-        run: python scripts/generate_telemetry.py
-
-      - name: Generate repository constellation
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/generate_constellation.py
+      - name: Generate stat cards
+        run: python scripts/generate_playful.py
 
       - name: Generate contribution heatmap
         env:
@@ -64,8 +59,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add data/contributions.json
-          git add assets/activity/github-telemetry.svg
-          git add assets/activity/repository-constellation.svg
+          git add assets/playful/stats.svg
           git add assets/activity/contribution-heatmap.svg
           git add -f data/calendar.json 2>/dev/null || true
 

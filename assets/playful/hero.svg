@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<title>Hi, I'm Rishikesh Kumar</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3ef"/><stop offset=".5" stop-color="#fff1d6"/><stop offset="1" stop-color="#d9f3ff"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#ff5c8a"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+</defs>
+<rect width="1000" height="380" rx="24" fill="url(#bg)"/>
+<circle cx="110" cy="80" r="70" fill="#ff5c8a" fill-opacity=".25"><animate attributeName="cy" values="80;110;80" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="300" r="90" fill="#7dd3fc" fill-opacity=".35"><animate attributeName="cy" values="300;270;300" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="880" cy="70" r="46" fill="#ffd166" fill-opacity=".55"><animate attributeName="r" values="46;54;46" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="70" cy="310" r="40" fill="#5eead4" fill-opacity=".45"><animate attributeName="cx" values="70;100;70" dur="5s" repeatCount="indefinite"/></circle>
+<g fill="#ffd166" stroke="#2b2350" stroke-width="3" stroke-linejoin="round"><path d="M905 150l9 19 21 3-15 15 4 21-19-10-19 10 4-21-15-15 21-3z"><animateTransform attributeName="transform" type="rotate" values="0 905 175;20 905 175;0 820 175" dur="4s" repeatCount="indefinite"/></path></g>
+<path d="M150 330q20-30 40 0t40 0 40 0" fill="none" stroke="#ff5c8a" stroke-width="6" stroke-linecap="round"/>
+<text x="500" y="125" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#2b2350">Hey there, I'm</text>
+<text x="500" y="205" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="url(#t)">Rishikesh Kumar</text>
+<rect x="250" y="240" width="500" height="64" rx="32" fill="#fff" stroke="#2b2350" stroke-width="3"/>
+<text x="285" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#ff5c8a">&gt;</text>
+<clipPath id="r0"><rect x="318" y="250" height="44" width="0"><animate attributeName="width" calcMode="discrete" values="0;17.2;34.4;51.6;68.8;86.0;103.2;120.4;137.6;154.8;172.0;189.2;206.4;223.6;240.8;258.0;275.2;275.2;0;0" keyTimes="0;0.00625;0.01250;0.01875;0.02500;0.03125;0.03750;0.04375;0.05000;0.05625;0.06250;0.06875;0.07500;0.08125;0.08750;0.09375;0.10000;0.23333;0.25000;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="318" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#2b2350" clip-path="url(#r0)" xml:space="preserve">AI / ML explorer</text>
+<clipPath id="r1"><rect x="318" y="250" height="44" width="0"><animate attributeName="width" calcMode="discrete" values="0;0;17.2;34.4;51.6;68.8;86.0;103.2;120.4;137.6;154.8;172.0;189.2;206.4;223.6;240.8;258.0;275.2;292.4;309.6;326.8;344.0;361.2;378.4;378.4;0;0" keyTimes="0;0.25000;0.25455;0.25909;0.26364;0.26818;0.27273;0.27727;0.28182;0.28636;0.29091;0.29545;0.30000;0.30455;0.30909;0.31364;0.31818;0.32273;0.32727;0.33182;0.33636;0.34091;0.34545;0.35000;0.48333;0.50000;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="318" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#2b2350" clip-path="url(#r1)" xml:space="preserve">Scientific ML tinkerer</text>
+<clipPath id="r2"><rect x="318" y="250" height="44" width="0"><animate attributeName="width" calcMode="discrete" values="0;0;17.2;34.4;51.6;68.8;86.0;103.2;120.4;137.6;154.8;172.0;189.2;206.4;223.6;240.8;258.0;275.2;292.4;309.6;326.8;344.0;361.2;378.4;395.6;395.6;0;0" keyTimes="0;0.50000;0.50435;0.50870;0.51304;0.51739;0.52174;0.52609;0.53043;0.53478;0.53913;0.54348;0.54783;0.55217;0.55652;0.56087;0.56522;0.56957;0.57391;0.57826;0.58261;0.58696;0.59130;0.59565;0.60000;0.73333;0.75000;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="318" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#2b2350" clip-path="url(#r2)" xml:space="preserve">Open-source contributor</text>
+<clipPath id="r3"><rect x="318" y="250" height="44" width="0"><animate attributeName="width" calcMode="discrete" values="0;0;17.2;34.4;51.6;68.8;86.0;103.2;120.4;137.6;154.8;172.0;189.2;206.4;223.6;240.8;258.0;275.2;292.4;309.6;326.8;344.0;361.2;361.2;0" keyTimes="0;0.75000;0.75476;0.75952;0.76429;0.76905;0.77381;0.77857;0.78333;0.78810;0.79286;0.79762;0.80238;0.80714;0.81190;0.81667;0.82143;0.82619;0.83095;0.83571;0.84048;0.84524;0.85000;0.98333;1.00000" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="318" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#2b2350" clip-path="url(#r3)" xml:space="preserve">Building NeuralPeriod</text>
+<rect x="318" y="254" width="4" height="36" fill="#ff5c8a"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></svg>

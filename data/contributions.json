@@ -4,13 +4,22 @@
   "public_repositories": 21,
   "followers": 2,
   "following": 6,
-  "external_merged_prs": 1,
-  "external_repositories": 1,
+  "external_merged_prs": 2,
+  "external_repositories": 2,
   "search_truncated": false,
   "repositories": [
+    "drkostas/hevy2garmin",
     "jwzhu-maker/issue-tracker"
   ],
   "recent_contributions": [
+    {
+      "repository": "drkostas/hevy2garmin",
+      "number": 851,
+      "title": "feat: show running version in dashboard footer",
+      "url": "https://github.com/drkostas/hevy2garmin/pull/851",
+      "status": "MERGED",
+      "updated_at": "2026-12-23T15:30:00Z"
+    },
     {
       "repository": "jwzhu-maker/issue-tracker",
       "number": 115,
