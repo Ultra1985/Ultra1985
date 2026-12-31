@@ -42,6 +42,7 @@ $$
 
 | Project | What I fixed | Status |
 |:---|:---|:---:|
+| [hevy2garmin](https://github.com/drkostas/hevy2garmin) | [PR #851 — show the running version in the dashboard footer](https://github.com/drkostas/hevy2garmin/pull/851) | ✅ Merged |
 | [issue-tracker](https://github.com/jwzhu-maker/issue-tracker) | [PR #115 — keep native browser shortcuts (Ctrl/Cmd+R, N) working](https://github.com/jwzhu-maker/issue-tracker/pull/115) | ✅ Merged |
 
 <img src="./assets/playful/squiggle.svg" width="100%" alt=""/>
