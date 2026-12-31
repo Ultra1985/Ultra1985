@@ -1,4 +1,3 @@
-
 name: Update Profile Telemetry
 
 on:
@@ -34,10 +33,16 @@ jobs:
 
       - name: Generate telemetry
         run: python scripts/generate_telemetry.py
-            - name: Generate repository constellation
+
+      - name: Generate repository constellation
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_constellation.py
+
+      - name: Generate contribution heatmap
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_heatmap.py
 
       - name: Validate JSON data
         run: python -m json.tool data/contributions.json > /dev/null
@@ -60,6 +65,9 @@ jobs:
 
           git add data/contributions.json
           git add assets/activity/github-telemetry.svg
+          git add assets/activity/repository-constellation.svg
+          git add assets/activity/contribution-heatmap.svg
+          git add -f data/calendar.json 2>/dev/null || true
 
           git diff --cached --check
 

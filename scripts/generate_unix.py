@@ -62,12 +62,14 @@ parts = [
 ]
 
 
-def text(x, y, value, size=16, color=RED):
+def text(x, y, value, size=16, color=RED, spacing=0):
     """Render escaped terminal text."""
 
+    extra = f' letter-spacing="{spacing}"' if spacing else ""
     parts.append(
         f'<text x="{x}" y="{y}" '
-        f'font-size="{size}" fill="{color}">'
+        f'font-size="{size}" fill="{color}"{extra} '
+        'xml:space="preserve">'
         f'{escape(value)}</text>'
     )
 
@@ -87,8 +89,8 @@ text(820, 42, "TTY-01", 16, DIM)
 divider(58)
 
 # Mainframe identity
-text(35, 105, "N E U R A L   I N T E L L I G E N C E", 28, BRIGHT)
-text(35, 139, "M A I N F R A M E", 25)
+text(35, 105, "NEURAL INTELLIGENCE", 28, BRIGHT, spacing=10)
+text(35, 139, "MAINFRAME", 25, spacing=14)
 
 text(35, 170, "ULTRA1985 // COMPUTATIONAL RESEARCH", 14, DIM)
 
@@ -104,15 +106,16 @@ text(35, 298, "Open-Source Contributor", 15)
 text(530, 220, "$ cat /research/domains", 17)
 
 domains = [
-    "01  Neural Computation",
+    "01  Deep Learning & Neural Architectures",
     "02  Scientific Machine Learning",
-    "03  Mathematical Modeling",
-    "04  Agentic Intelligence",
-    "05  Optimization Dynamics",
+    "03  Harmonic Neural Representations",
+    "04  Optimization & Learning Dynamics",
+    "05  Out-of-Distribution Generalization",
+    "06  Agentic Intelligence Systems",
 ]
 
 for index, domain in enumerate(domains):
-    text(530, 247 + index * 20, domain, 14, BRIGHT)
+    text(530, 245 + index * 17, domain, 13, BRIGHT)
 
 divider(350)
 
