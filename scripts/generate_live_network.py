@@ -18,7 +18,7 @@ LAYERS = [5, 8, 8, 5, 3]
 X0, X1 = 130, 870
 TOP, BOT = 110, 400
 PASS = 5.0  # seconds per forward pass
-RED, SOFT = "#ef4444", "#fca5a5"
+RED, SOFT = "#ad44ee", "#daa4fc"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 
 random.seed(1985)
@@ -35,7 +35,7 @@ o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
 <desc>Animated neural network; counters update every second.</desc>
 <defs>
   <radialGradient id="bg" cx="50%" cy="50%" r="70%">
-    <stop offset="0" stop-color="#21090e"/><stop offset="1" stop-color="#050203"/>
+    <stop offset="0" stop-color="#130921"/><stop offset="1" stop-color="#020205"/>
   </radialGradient>
   <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
     <feGaussianBlur stdDeviation="3" result="b"/>
@@ -43,11 +43,11 @@ o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
   </filter>
 </defs>
 <rect width="{W}" height="{H}" rx="16" fill="url(#bg)"/>
-<rect x="12" y="12" width="{W-24}" height="{H-24}" rx="12" fill="none" stroke="#63212a" stroke-width="2"/>
+<rect x="12" y="12" width="{W-24}" height="{H-24}" rx="12" fill="none" stroke="#412063" stroke-width="2"/>
 <g font-family="{MONO}">
 <text x="35" y="42" font-size="15" fill="{RED}">NIM/UNIX // LIVE NEURAL NETWORK</text>
-<text x="965" y="42" font-size="13" fill="#a85c64" text-anchor="end">SIM_01</text>
-<line x1="35" y1="58" x2="965" y2="58" stroke="#63212a" opacity=".8"/>
+<text x="965" y="42" font-size="13" fill="#835ba8" text-anchor="end">SIM_01</text>
+<line x1="35" y1="58" x2="965" y2="58" stroke="#412063" opacity=".8"/>
 </g>''']
 
 # connections
@@ -82,7 +82,7 @@ for li, layer in enumerate(nodes):
     for (x, y) in layer:
         shim = random.uniform(2.0, 4.5)
         o.append(
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="#1a0a0d" stroke="{RED}" stroke-opacity=".7"/>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="#110a1a" stroke="{RED}" stroke-opacity=".7"/>'
             f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="{RED}" filter="url(#glow)">'
             f'<animate attributeName="opacity" values=".35;.7;.35" dur="{shim:.2f}s" '
             f'begin="{-random.uniform(0, shim):.2f}s" repeatCount="indefinite"/></circle>'
@@ -97,7 +97,7 @@ for li, layer in enumerate(nodes):
 
 # layer labels
 names = ["INPUT", "HIDDEN 1", "HIDDEN 2", "HIDDEN 3", "OUTPUT"]
-o.append(f'<g font-family="{MONO}" font-size="11" fill="#a85c64" text-anchor="middle">')
+o.append(f'<g font-family="{MONO}" font-size="11" fill="#835ba8" text-anchor="middle">')
 for li, layer in enumerate(nodes):
     o.append(f'<text x="{layer[0][0]:.0f}" y="{BOT+34}">{names[li]}</text>')
 o.append("</g>")
@@ -106,7 +106,7 @@ o.append("</g>")
 LOOP = 60
 
 def ticker(x, y, label, fn, size=20, color=SOFT):
-    o.append(f'<text x="{x}" y="{y-24}" font-family="{MONO}" font-size="10" fill="#a85c64" letter-spacing="2">{label}</text>')
+    o.append(f'<text x="{x}" y="{y-24}" font-family="{MONO}" font-size="10" fill="#835ba8" letter-spacing="2">{label}</text>')
     for k in range(LOOP):
         a, b = k / LOOP, (k + 1) / LOOP
         kt = f"0;{a:.5f};{b:.5f};1" if k < LOOP - 1 else f"0;{a:.5f};1;1"
@@ -129,10 +129,10 @@ ticker(500, 490, "ACCURACY", lambda k: f"{acc(k):.2f}%")
 ticker(740, 490, "T+", lambda k: f"{k:02d}s")
 
 # seconds progress bar
-o.append(f'<rect x="35" y="505" width="930" height="2" fill="#2a0d13"/>'
+o.append(f'<rect x="35" y="505" width="930" height="2" fill="#190c2a"/>'
          f'<rect x="35" y="505" width="0" height="2" fill="{RED}">'
          f'<animate attributeName="width" values="0;930" dur="{LOOP}s" repeatCount="indefinite"/></rect>')
-o.append(f'<text x="965" y="490" font-family="{MONO}" font-size="10" fill="#63212a" text-anchor="end">SIMULATED // 60s LOOP</text>')
+o.append(f'<text x="965" y="490" font-family="{MONO}" font-size="10" fill="#412063" text-anchor="end">SIMULATED // 60s LOOP</text>')
 o.append("</svg>")
 
 OUTPUT.write_text("\n".join(o), encoding="utf-8")

@@ -26,7 +26,7 @@ out = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" view
 <desc>Animated dotted data flows converging on a profile card.</desc>
 <defs>
   <radialGradient id="glow" cx="50%" cy="50%" r="55%">
-    <stop offset="0%" stop-color="#2a0d13" stop-opacity="0.9"/>
+    <stop offset="0%" stop-color="#190c2a" stop-opacity="0.9"/>
     <stop offset="100%" stop-color="#000" stop-opacity="0"/>
   </radialGradient>
   <pattern id="dither" width="2" height="2" patternUnits="userSpaceOnUse">
@@ -109,7 +109,7 @@ field(196, "FOCUS", "Harmonic neural representations")
 field(258, "ACTIVE RESEARCH", "NeuralPeriod")
 
 # status line
-out.append(f'<circle cx="26" cy="326" r="3" fill="#ef4444"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>')
+out.append(f'<circle cx="26" cy="326" r="3" fill="#ad44ee"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>')
 t(36, 330, "RESEARCH IN PROGRESS", 9.5, "#94a3b8", 300, 2, "start")
 
 # button

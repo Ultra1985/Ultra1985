@@ -84,8 +84,8 @@ parts = [
     """
     <defs>
         <radialGradient id="background">
-            <stop offset="0%" stop-color="#260b12"/>
-            <stop offset="100%" stop-color="#080305"/>
+            <stop offset="0%" stop-color="#150b25"/>
+            <stop offset="100%" stop-color="#040308"/>
         </radialGradient>
 
         <pattern id="grid"
@@ -93,7 +93,7 @@ parts = [
                  patternUnits="userSpaceOnUse">
             <path d="M25 0H0V25"
                   fill="none"
-                  stroke="#ef4444"
+                  stroke="#ad44ee"
                   opacity="0.08"/>
         </pattern>
     </defs>
@@ -105,16 +105,16 @@ parts = [
           rx="12" fill="url(#grid)"/>
 
     <rect x="12" y="12" width="976" height="516"
-          rx="8" fill="none" stroke="#63212a"/>
+          rx="8" fill="none" stroke="#412063"/>
 
     <g font-family="monospace">
         <text x="35" y="42"
-              font-size="16" fill="#ef4444">
+              font-size="16" fill="#ad44ee">
             NIM/UNIX // COGNITIVE ENGINE
         </text>
 
         <text x="965" y="42" text-anchor="end"
-              font-size="13" fill="#b77980">
+              font-size="13" fill="#9879b7">
             CORE_01
         </text>
     </g>
@@ -146,7 +146,7 @@ for i, j in edges:
 
     parts.append(
         f'<path d="{paths[0]}" '
-        'stroke="#ef4444" stroke-width="0.7" '
+        'stroke="#ad44ee" stroke-width="0.7" '
         'opacity="0.35" fill="none">'
         f'<animate attributeName="d" values="{values}" '
         f'dur="{DURATION}s" repeatCount="indefinite"/>'
@@ -160,7 +160,7 @@ for i in range(len(points)):
 
     x, y = frames[0][i]
 
-    color = "#fecaca" if i % 17 == 0 else "#ef4444"
+    color = "#eac9fe" if i % 17 == 0 else "#ad44ee"
     radius = 2.8 if i % 17 == 0 else 1.5
 
     parts.append(
@@ -175,21 +175,21 @@ for i in range(len(points)):
 
 parts.append("""
     <line x1="35" y1="455" x2="965" y2="455"
-          stroke="#63212a"/>
+          stroke="#412063"/>
 
     <g font-family="monospace">
         <text x="35" y="482"
-              font-size="14" fill="#ef4444">
+              font-size="14" fill="#ad44ee">
             RENDERER: PROCEDURAL 3D PROJECTION
         </text>
 
         <text x="35" y="505"
-              font-size="12" fill="#b77980">
+              font-size="12" fill="#9879b7">
             CONCEPTUAL TOPOLOGY // ULTRA1985
         </text>
 
         <text x="965" y="505" text-anchor="end"
-              font-size="12" fill="#fca5a5">
+              font-size="12" fill="#daa4fc">
             COGNITIVE INTELLIGENCE
         </text>
     </g>

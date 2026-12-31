@@ -11,10 +11,10 @@ OUTPUT = ROOT / "assets/research/unix-console.svg"
 WIDTH = 1000
 HEIGHT = 780
 
-RED = "#ef4444"
-BRIGHT = "#fca5a5"
-DIM = "#a85c64"
-BACKGROUND = "#070304"
+RED = "#ad44ee"
+BRIGHT = "#daa4fc"
+DIM = "#835ba8"
+BACKGROUND = "#040306"
 
 parts = [
     f'<svg xmlns="http://www.w3.org/2000/svg" '
@@ -26,8 +26,8 @@ parts = [
 
     <defs>
         <radialGradient id="screen">
-            <stop offset="0%" stop-color="#21090e"/>
-            <stop offset="100%" stop-color="#070304"/>
+            <stop offset="0%" stop-color="#130921"/>
+            <stop offset="100%" stop-color="#040306"/>
         </radialGradient>
 
         <pattern id="scanlines"
@@ -55,7 +55,7 @@ parts = [
 
     <rect x="12" y="12" width="976" height="756"
           rx="12" fill="none"
-          stroke="#63212a" stroke-width="2"/>
+          stroke="#412063" stroke-width="2"/>
 
     <g font-family="monospace">
     """,
@@ -78,7 +78,7 @@ def divider(y):
     parts.append(
         f'<line x1="35" y1="{y}" '
         f'x2="965" y2="{y}" '
-        'stroke="#63212a" opacity="0.8"/>'
+        'stroke="#412063" opacity="0.8"/>'
     )
 
 
@@ -170,13 +170,13 @@ for y in range(410, 551, 20):
     parts.append(
         f'<line x1="530" y1="{y}" '
         f'x2="950" y2="{y}" '
-        'stroke="#63212a" '
+        'stroke="#412063" '
         'stroke-dasharray="2 4" opacity="0.5"/>'
     )
 
 parts.append(
     f'<polyline points="{" ".join(points)}" '
-    'fill="none" stroke="#ef4444" '
+    'fill="none" stroke="#ad44ee" '
     'stroke-width="2" filter="url(#glow)"/>'
 )
 
@@ -200,7 +200,7 @@ text(35, 730, "ultra1985@nim-unix:~$", 17)
 
 parts.append("""
     <rect x="265" y="715" width="10" height="18"
-          fill="#ef4444">
+          fill="#ad44ee">
         <animate attributeName="opacity"
                  values="1;1;0;0;1"
                  keyTimes="0;0.49;0.5;0.99;1"

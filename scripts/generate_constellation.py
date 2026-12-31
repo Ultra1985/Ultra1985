@@ -21,11 +21,11 @@ CX, CY = 500, 365
 TOKEN = os.environ.get("GITHUB_TOKEN")
 
 PALETTE = [
-    "#ef4444",
-    "#f87171",
-    "#fca5a5",
-    "#b91c1c",
-    "#fb7185",
+    "#ad44ee",
+    "#c470f8",
+    "#daa4fc",
+    "#7c1bb9",
+    "#b470fb",
     "#e5e7eb",
 ]
 
@@ -105,8 +105,8 @@ parts = [
     """
     <defs>
         <radialGradient id="background">
-            <stop offset="0%" stop-color="#260b12"/>
-            <stop offset="100%" stop-color="#080305"/>
+            <stop offset="0%" stop-color="#150b25"/>
+            <stop offset="100%" stop-color="#040308"/>
         </radialGradient>
 
         <filter id="glow"
@@ -125,7 +125,7 @@ parts = [
                  patternUnits="userSpaceOnUse">
             <path d="M25 0H0V25"
                   fill="none"
-                  stroke="#ef4444"
+                  stroke="#ad44ee"
                   opacity="0.08"/>
         </pattern>
     </defs>
@@ -137,14 +137,14 @@ parts = [
           rx="14" fill="url(#grid)"/>
 
     <rect x="12" y="12" width="976" height="756"
-          rx="8" fill="none" stroke="#63212a"/>
+          rx="8" fill="none" stroke="#412063"/>
 
     <g font-family="monospace">
     """,
 ]
 
 
-def text(x, y, value, size=14, color="#fca5a5",
+def text(x, y, value, size=14, color="#daa4fc",
          anchor="start"):
     parts.append(
         f'<text x="{x}" y="{y}" '
@@ -157,17 +157,17 @@ def text(x, y, value, size=14, color="#fca5a5",
 text(
     35, 42,
     "NIM/UNIX // REPOSITORY CONSTELLATION",
-    18, "#ef4444",
+    18, "#ad44ee",
 )
 
-text(965, 42, "SYS_02", 14, "#b77980", "end")
+text(965, 42, "SYS_02", 14, "#9879b7", "end")
 
 # Orbital reference rings.
 for radius in (80, 150, 220, 270):
     parts.append(
         f'<circle cx="{CX}" cy="{CY}" '
         f'r="{radius}" fill="none" '
-        'stroke="#ef4444" opacity="0.16" '
+        'stroke="#ad44ee" opacity="0.16" '
         'stroke-dasharray="3 7"/>'
     )
 
@@ -273,41 +273,41 @@ for index, node in enumerate(positions):
 # Central profile core.
 parts.append(
     f'<circle cx="{CX}" cy="{CY}" r="52" '
-    'fill="#21090e" stroke="#ef4444" '
+    'fill="#130921" stroke="#ad44ee" '
     'stroke-width="1.5" filter="url(#glow)"/>'
 )
 
-text(CX, CY - 5, USERNAME, 16, "#fca5a5", "middle")
-text(CX, CY + 17, "NEURAL CORE", 10, "#ef4444", "middle")
+text(CX, CY - 5, USERNAME, 16, "#daa4fc", "middle")
+text(CX, CY + 17, "NEURAL CORE", 10, "#ad44ee", "middle")
 
 # Footer.
 parts.append(
     '<line x1="35" y1="650" x2="965" y2="650" '
-    'stroke="#63212a"/>'
+    'stroke="#412063"/>'
 )
 
 text(
     35, 678,
     f"REPOSITORIES: {count}  //  LANGUAGES: {len(languages)}",
-    14, "#ef4444",
+    14, "#ad44ee",
 )
 
 text(
     35, 702,
     "NODE SIZE: STARS | GROUPING: PRIMARY LANGUAGE",
-    12, "#b77980",
+    12, "#9879b7",
 )
 
 text(
     35, 725,
     "SOURCE: GITHUB REST API // PUBLIC REPOSITORIES",
-    12, "#b77980",
+    12, "#9879b7",
 )
 
 text(
     35, 750,
     "ultra1985@constellation:~$",
-    14, "#ef4444",
+    14, "#ad44ee",
 )
 
 parts.extend(["</g>", "</svg>"])

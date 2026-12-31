@@ -105,8 +105,8 @@ parts = [
     """
     <defs>
         <radialGradient id="screen">
-            <stop offset="0%" stop-color="#260b12"/>
-            <stop offset="100%" stop-color="#070304"/>
+            <stop offset="0%" stop-color="#150b25"/>
+            <stop offset="100%" stop-color="#040306"/>
         </radialGradient>
 
         <pattern id="scanlines"
@@ -134,25 +134,25 @@ parts = [
           rx="14" fill="url(#screen)"/>
 
     <rect x="12" y="12" width="976" height="596"
-          rx="8" fill="none" stroke="#63212a"/>
+          rx="8" fill="none" stroke="#412063"/>
 
     <g font-family="monospace">
         <text x="35" y="42"
-              font-size="18" fill="#ef4444">
+              font-size="18" fill="#ad44ee">
             NIM/UNIX // ASCII INTELLIGENCE
         </text>
 
         <text x="965" y="42"
               text-anchor="end"
-              font-size="14" fill="#b77980">
+              font-size="14" fill="#9879b7">
             TTY-04
         </text>
 
         <line x1="35" y1="60" x2="965" y2="60"
-              stroke="#63212a"/>
+              stroke="#412063"/>
 
         <text x="35" y="87"
-              font-size="16" fill="#fca5a5">
+              font-size="16" fill="#daa4fc">
             $ ./neural_ascii --rotate
         </text>
     </g>
@@ -183,7 +183,7 @@ for index in range(FRAMES):
     parts.append(
         f'<g opacity="{initial_opacity}" '
         'font-family="monospace" '
-        'font-size="14" fill="#f87171" '
+        'font-size="14" fill="#c470f8" '
         'xml:space="preserve">'
     )
 
@@ -210,33 +210,33 @@ for index in range(FRAMES):
 # Terminal metadata and footer.
 parts.append("""
     <line x1="35" y1="500" x2="965" y2="500"
-          stroke="#63212a"/>
+          stroke="#412063"/>
 
     <g font-family="monospace" font-size="13">
-        <text x="35" y="525" fill="#ef4444">
+        <text x="35" y="525" fill="#ad44ee">
             ENGINE : ASCII RASTERIZER
         </text>
 
-        <text x="35" y="547" fill="#fca5a5">
+        <text x="35" y="547" fill="#daa4fc">
             MODE   : PROCEDURAL 3D PROJECTION
         </text>
 
-        <text x="530" y="525" fill="#ef4444">
+        <text x="530" y="525" fill="#ad44ee">
             SHADER : DEPTH-BASED LUMINANCE
         </text>
 
-        <text x="530" y="547" fill="#fca5a5">
+        <text x="530" y="547" fill="#daa4fc">
             OPERATOR : ULTRA1985
         </text>
 
         <text x="35" y="580"
-              font-size="16" fill="#ef4444">
+              font-size="16" fill="#ad44ee">
             ultra1985@nim-unix:~$
         </text>
     </g>
 
     <rect x="250" y="566"
-          width="10" height="17" fill="#ef4444">
+          width="10" height="17" fill="#ad44ee">
         <animate attributeName="opacity"
                  values="1;1;0;0;1"
                  keyTimes="0;0.49;0.5;0.99;1"

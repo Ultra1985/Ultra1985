@@ -36,7 +36,7 @@ parts = [
 
     <defs>
         <radialGradient id="background">
-            <stop offset="0%" stop-color="#260b12"/>
+            <stop offset="0%" stop-color="#150b25"/>
             <stop offset="100%" stop-color="#08090b"/>
         </radialGradient>
 
@@ -53,7 +53,7 @@ parts = [
                  patternUnits="userSpaceOnUse">
             <path d="M30 0H0V30"
                   fill="none"
-                  stroke="#ef4444"
+                  stroke="#ad44ee"
                   stroke-width="0.5"
                   opacity="0.10"/>
         </pattern>
@@ -67,7 +67,7 @@ parts = [
 
     <rect x="12" y="12" width="976" height="436"
           rx="8" fill="none"
-          stroke="#ef4444" opacity="0.25"/>
+          stroke="#ad44ee" opacity="0.25"/>
     """,
 ]
 
@@ -75,7 +75,7 @@ parts = [
 for radius in (45, 85, 125, 155):
     parts.append(
         f'<circle cx="{CX}" cy="{CY}" r="{radius}" '
-        'fill="none" stroke="#ef4444" '
+        'fill="none" stroke="#ad44ee" '
         'stroke-dasharray="4 8" opacity="0.18"/>'
     )
 
@@ -87,7 +87,7 @@ for i, (x1, y1) in enumerate(nodes):
         parts.append(
             f'<line x1="{x1:.2f}" y1="{y1:.2f}" '
             f'x2="{x2:.2f}" y2="{y2:.2f}" '
-            'stroke="#ef4444" stroke-width="0.8" '
+            'stroke="#ad44ee" stroke-width="0.8" '
             'opacity="0.18"/>'
         )
 
@@ -95,7 +95,7 @@ for i, (x1, y1) in enumerate(nodes):
 for i, (x, y) in enumerate(nodes):
     radius = rng.uniform(1.2, 3.0)
     duration = rng.uniform(2, 5)
-    color = "#ffffff" if i % 11 == 0 else "#ef4444"
+    color = "#ffffff" if i % 11 == 0 else "#ad44ee"
 
     parts.append(
         f'<circle cx="{x:.2f}" cy="{y:.2f}" '
@@ -114,7 +114,7 @@ for i in range(24):
     end = nodes[(i * 5 + 13) % NODE_COUNT]
 
     parts.append(
-        '<circle r="2.5" fill="#fca5a5" '
+        '<circle r="2.5" fill="#daa4fc" '
         'filter="url(#glow)">'
         '<animateMotion '
         f'path="M{start[0]:.2f},{start[1]:.2f} '
@@ -127,19 +127,19 @@ for i in range(24):
 # Central cognitive core and typography
 parts.append("""
     <circle cx="500" cy="180" r="35"
-            fill="#200a10"
-            stroke="#ef4444"
+            fill="#120a20"
+            stroke="#ad44ee"
             stroke-width="1.5"
             filter="url(#glow)"/>
 
     <g font-family="monospace" text-anchor="middle">
         <text x="500" y="177"
-              font-size="12" fill="#fca5a5">
+              font-size="12" fill="#daa4fc">
             NEURAL
         </text>
 
         <text x="500" y="193"
-              font-size="12" fill="#ef4444">
+              font-size="12" fill="#ad44ee">
             CORE
         </text>
 
@@ -151,7 +151,7 @@ parts.append("""
 
         <text x="500" y="384"
               font-size="17" letter-spacing="3"
-              fill="#ef4444">
+              fill="#ad44ee">
             ARTIFICIAL INTELLIGENCE &amp; MACHINE LEARNING
         </text>
 

@@ -16,7 +16,7 @@ DATA = ROOT / "data/calendar.json"
 OUTPUT = ROOT / "assets/activity/contribution-heatmap.svg"
 LOGIN = "Ultra1985"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-LEVELS = ["#1a0d10", "#4a1520", "#8a1f2e", "#cf3344", "#ff7a86"]
+LEVELS = ["#120d1a", "#2b144a", "#531f8a", "#8332cf", "#c17aff"]
 
 QUERY = """query($login:String!){user(login:$login){contributionsCollection{
 contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
@@ -60,15 +60,15 @@ CELL, GAP, X0, Y0 = 14, 3, 62, 84
 W, H = 1000, 250
 o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <title>Ultra1985 contribution heatmap</title>
-<rect width="{W}" height="{H}" rx="16" fill="#070304"/>
-<rect x="12" y="12" width="{W-24}" height="{H-24}" rx="12" fill="none" stroke="#63212a" stroke-width="2"/>
+<rect width="{W}" height="{H}" rx="16" fill="#040306"/>
+<rect x="12" y="12" width="{W-24}" height="{H-24}" rx="12" fill="none" stroke="#412063" stroke-width="2"/>
 <g font-family="{MONO}">
-<text x="35" y="42" font-size="15" fill="#ef4444">NIM/UNIX // CONTRIBUTION HEATMAP</text>
-<text x="965" y="42" font-size="13" fill="#fca5a5" text-anchor="end">{f"{total} CONTRIBUTIONS // LAST YEAR" if total is not None else "SYNCING…"}</text>
-<line x1="35" y1="58" x2="965" y2="58" stroke="#63212a" opacity=".8"/>''']
+<text x="35" y="42" font-size="15" fill="#ad44ee">NIM/UNIX // CONTRIBUTION HEATMAP</text>
+<text x="965" y="42" font-size="13" fill="#daa4fc" text-anchor="end">{f"{total} CONTRIBUTIONS // LAST YEAR" if total is not None else "SYNCING…"}</text>
+<line x1="35" y1="58" x2="965" y2="58" stroke="#412063" opacity=".8"/>''']
 
 for i, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
-    o.append(f'<text x="35" y="{Y0 + i*(CELL+GAP) + 11}" font-size="10" fill="#a85c64">{name}</text>')
+    o.append(f'<text x="35" y="{Y0 + i*(CELL+GAP) + 11}" font-size="10" fill="#835ba8">{name}</text>')
 
 last_month = None
 for wi in range(53):
@@ -77,7 +77,7 @@ for wi in range(53):
     if days:
         d0 = dt.date.fromisoformat(days[0]["date"])
         if d0.month != last_month and d0.day <= 14:
-            o.append(f'<text x="{X0 + wi*(CELL+GAP)}" y="{Y0-10}" font-size="10" fill="#a85c64">{d0.strftime("%b")}</text>')
+            o.append(f'<text x="{X0 + wi*(CELL+GAP)}" y="{Y0-10}" font-size="10" fill="#835ba8">{d0.strftime("%b")}</text>')
             last_month = d0.month
     for di in range(7):
         if w and di < len(days):
@@ -94,11 +94,11 @@ for wi in range(53):
                      f'<animate attributeName="opacity" values="0;.35;0" dur="3s" begin="{(wi%7)*0.4:.1f}s" repeatCount="indefinite"/></rect>')
 
 ly = Y0 + 7 * (CELL + GAP) + 22
-o.append(f'<text x="800" y="{ly+10}" font-size="10" fill="#a85c64" text-anchor="end">Less</text>')
+o.append(f'<text x="800" y="{ly+10}" font-size="10" fill="#835ba8" text-anchor="end">Less</text>')
 for i, c in enumerate(LEVELS):
     o.append(f'<rect x="{808 + i*18}" y="{ly}" width="12" height="12" rx="3" fill="{c}"/>')
-o.append(f'<text x="{808+5*18+4}" y="{ly+10}" font-size="10" fill="#a85c64">More</text>')
-o.append(f'<text x="35" y="{ly+10}" font-size="10" fill="#63212a">SOURCE: GITHUB GRAPHQL API // REFRESHED DAILY</text>')
+o.append(f'<text x="{808+5*18+4}" y="{ly+10}" font-size="10" fill="#835ba8">More</text>')
+o.append(f'<text x="35" y="{ly+10}" font-size="10" fill="#412063">SOURCE: GITHUB GRAPHQL API // REFRESHED DAILY</text>')
 o.append("</g></svg>")
 
 OUTPUT.write_text("\n".join(o), encoding="utf-8")

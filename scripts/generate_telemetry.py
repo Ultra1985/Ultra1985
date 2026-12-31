@@ -9,11 +9,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/contributions.json"
 OUTPUT = ROOT / "assets/activity/github-telemetry.svg"
 
-RED = "#ef4444"
-BRIGHT = "#fca5a5"
-DIM = "#b77980"
+RED = "#ad44ee"
+BRIGHT = "#daa4fc"
+DIM = "#9879b7"
 GREEN = "#4ade80"
-BORDER = "#63212a"
+BORDER = "#412063"
 
 if not DATA.exists():
     raise SystemExit(
@@ -37,8 +37,8 @@ parts = [
     """
     <defs>
         <radialGradient id="screen">
-            <stop offset="0%" stop-color="#21090e"/>
-            <stop offset="100%" stop-color="#070304"/>
+            <stop offset="0%" stop-color="#130921"/>
+            <stop offset="100%" stop-color="#040306"/>
         </radialGradient>
 
         <pattern id="scanlines"
@@ -88,7 +88,7 @@ def metric(x, y, label, value):
     parts.append(
         f'<rect x="{x}" y="{y}" '
         'width="450" height="90" rx="4" '
-        f'fill="#19090d" stroke="{BORDER}"/>'
+        f'fill="#0f0819" stroke="{BORDER}"/>'
     )
 
     text(x + 15, y + 25, label, 13, DIM)
@@ -184,7 +184,7 @@ text(35, y + 78, "ultra1985@nim-unix:~$", 16)
 
 parts.append(
     f'<rect x="250" y="{y + 64}" '
-    'width="10" height="17" fill="#ef4444">'
+    'width="10" height="17" fill="#ad44ee">'
     '<animate attributeName="opacity" '
     'values="1;1;0;0;1" '
     'keyTimes="0;0.49;0.5;0.99;1" '

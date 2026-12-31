@@ -1,22 +1,22 @@
 <div align="center">
 
 <a href="https://github.com/Ultra1985/NeuralPeriod">
-<img src="./assets/neural/gateway-flow.svg" width="100%" alt="Rishikesh Kumar — Ultra1985 gateway"/>
+<img src="./assets/neural/vibe-hero.svg" width="100%" alt="Rishikesh Kumar — vibe coding, AI research, open source"/>
 </a>
 
 <br/>
 
-![Neural Computation](https://img.shields.io/badge/NEURAL_COMPUTATION-ef4444?style=flat-square&labelColor=1a0a0d)
-![Scientific ML](https://img.shields.io/badge/SCIENTIFIC_ML-ef4444?style=flat-square&labelColor=1a0a0d)
-![Open Source](https://img.shields.io/badge/OPEN_SOURCE-ef4444?style=flat-square&labelColor=1a0a0d)
-![Python](https://img.shields.io/badge/PYTHON-fca5a5?style=flat-square&labelColor=1a0a0d)
-![PyTorch](https://img.shields.io/badge/PYTORCH-fca5a5?style=flat-square&labelColor=1a0a0d)
+![Neural Computation](https://img.shields.io/badge/NEURAL_COMPUTATION-a78bfa?style=flat-square&labelColor=0d0a1a)
+![Scientific ML](https://img.shields.io/badge/SCIENTIFIC_ML-a78bfa?style=flat-square&labelColor=0d0a1a)
+![Open Source](https://img.shields.io/badge/OPEN_SOURCE-a78bfa?style=flat-square&labelColor=0d0a1a)
+![Python](https://img.shields.io/badge/PYTHON-f0abfc?style=flat-square&labelColor=0d0a1a)
+![PyTorch](https://img.shields.io/badge/PYTORCH-f0abfc?style=flat-square&labelColor=0d0a1a)
 
 </div>
 
 ---
 
-## `01` // Operator Identification
+## ⚡ `01` // Who's vibing
 
 ```yaml
 operator: Rishikesh Kumar
@@ -31,7 +31,7 @@ focus:
 mission: Understanding the computational foundations of intelligence
 ```
 
-I am exploring how neural networks learn mathematical structures, recover
+Idea → prompt → ship. I vibe-code with AI tools while exploring how neural networks learn mathematical structures, recover
 underlying patterns, and generalize beyond their training distributions.
 
 My interests lie at the intersection of mathematics, machine learning,
@@ -39,7 +39,7 @@ experimental research, and open-source engineering.
 
 ---
 
-## `02` // Research Domains
+## 🧠 `02` // What I'm into
 
 | Module | Research Interest |
 |:---|:---|
@@ -52,7 +52,7 @@ experimental research, and open-source engineering.
 
 ---
 
-## `03` // Active Research
+## 🚀 `03` // Now shipping
 
 ### [NeuralPeriod](https://github.com/Ultra1985/NeuralPeriod)
 
@@ -77,7 +77,7 @@ $$
 
 ---
 
-## `04` // Research Console
+## 💻 `04` // The console
 
 <div align="center">
 
@@ -87,7 +87,7 @@ $$
 
 ---
 
-## `05` // Open-Source Engineering
+## 🤝 `05` // Open source
 
 Contributing to existing software projects through focused bug fixes,
 testing, and technical collaboration.
@@ -98,7 +98,7 @@ testing, and technical collaboration.
 
 ---
 
-## `06` // GitHub Telemetry
+## 📡 `06` // Live stats
 
 <div align="center">
 
@@ -118,7 +118,7 @@ testing, and technical collaboration.
 
 ---
 
-## `07` // Computational Environment
+## 🛠️ `07` // Stack
 
 <div align="center">
 
@@ -135,7 +135,7 @@ testing, and technical collaboration.
 
 ---
 
-## `08` // Repository Constellation
+## 🌌 `08` // Repo constellation
 
 <div align="center">
 
@@ -148,7 +148,7 @@ Generated from the GitHub REST API and refreshed daily.</sub>
 
 ---
 
-## `09` // Live Neural Network
+## 🧬 `09` // Live neural net
 
 <div align="center">
 
@@ -160,7 +160,7 @@ Generated from the GitHub REST API and refreshed daily.</sub>
 
 ---
 
-## `10` // Neural Intelligence Engine
+## 🎛️ `10` // Neural engine
 
 <div align="center">
 
@@ -185,7 +185,7 @@ Generated from the GitHub REST API and refreshed daily.</sub>
 
 ---
 
-## `11` // Research Philosophy
+## ✨ `11` // The vibe
 
 $$
 \theta^*=\arg\min_\theta \mathcal{L}(f_\theta(x),y)
