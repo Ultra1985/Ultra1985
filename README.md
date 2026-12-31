@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./assets/neural/cognitive-network.svg" width="100%" alt="Ultra1985 — Neural Intelligence"/>
+<a href="https://github.com/Ultra1985/NeuralPeriod">
+<img src="./assets/neural/gateway-flow.svg" width="100%" alt="Rishikesh Kumar — Ultra1985 gateway"/>
+</a>
 
 <br/>
 
@@ -139,6 +141,12 @@ Generated from the GitHub REST API and refreshed daily.</sub>
 ---
 
 ## `09` // Neural Intelligence Engine
+
+<div align="center">
+
+<img src="./assets/neural/cognitive-network.svg" width="100%" alt="Ultra1985 — Neural Intelligence"/>
+
+</div>
 
 <table>
 <tr>

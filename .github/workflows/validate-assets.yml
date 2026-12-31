@@ -44,6 +44,7 @@ jobs:
           required = [
               Path("README.md"),
               Path("assets/neural/cognitive-network.svg"),
+              Path("assets/neural/gateway-flow.svg"),
               Path("assets/research/unix-console.svg"),
               Path("assets/activity/github-telemetry.svg"),
               Path("assets/neural/cognitive-brain.svg"),
