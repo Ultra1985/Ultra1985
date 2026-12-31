@@ -14,9 +14,12 @@
 
 </div>
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## ⚡ `01` // Who's vibing
+
+<img src="./assets/vibe/flow.svg" width="100%" alt="Idea, prompt, build, test, ship, repeat"/>
+
 
 ```yaml
 operator: Rishikesh Kumar
@@ -37,7 +40,7 @@ underlying patterns, and generalize beyond their training distributions.
 My interests lie at the intersection of mathematics, machine learning,
 experimental research, and open-source engineering.
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 🧠 `02` // What I'm into
 
@@ -50,7 +53,7 @@ experimental research, and open-source engineering.
 | `R-05` | Out-of-Distribution Generalization |
 | `R-06` | Agentic Intelligence Systems |
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 🚀 `03` // Now shipping
 
@@ -75,7 +78,7 @@ $$
 
 `PyTorch` `NumPy` `Scientific Computing` `Experimental ML`
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 💻 `04` // The console
 
@@ -85,7 +88,7 @@ $$
 
 </div>
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 🤝 `05` // Open source
 
@@ -96,7 +99,7 @@ testing, and technical collaboration.
 |:---|:---|:---:|
 | [issue-tracker](https://github.com/jwzhu-maker/issue-tracker) | [PR #115 — Native browser shortcut compatibility](https://github.com/jwzhu-maker/issue-tracker/pull/115) | ✅ Merged |
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 📡 `06` // Live stats
 
@@ -116,9 +119,11 @@ testing, and technical collaboration.
 
 <sub>Open-source activity spans organizations such as Apache and sktime.</sub>
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ `07` // Stack
+
+<img src="./assets/vibe/stack.svg" width="100%" alt="Python, PyTorch, NumPy, Matplotlib, Git, GitHub Actions"/>
 
 <div align="center">
 
@@ -133,7 +138,7 @@ testing, and technical collaboration.
 | Scientific visualization | Matplotlib |
 | Engineering | Git · GitHub Actions · Automated Testing |
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 🌌 `08` // Repo constellation
 
@@ -146,7 +151,7 @@ testing, and technical collaboration.
 <sub>Public repositories grouped by primary language and sized by star count.
 Generated from the GitHub REST API and refreshed daily.</sub>
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 🧬 `09` // Live neural net
 
@@ -158,7 +163,7 @@ Generated from the GitHub REST API and refreshed daily.</sub>
 
 <sub>Signals flow through every layer and the counters tick each second on a 60 s loop. A visual simulation, not real training output.</sub>
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## 🎛️ `10` // Neural engine
 
@@ -183,7 +188,7 @@ Generated from the GitHub REST API and refreshed daily.</sub>
 </tr>
 </table>
 
----
+<img src="./assets/vibe/divider.svg" width="100%" alt=""/>
 
 ## ✨ `11` // The vibe
 
@@ -204,3 +209,5 @@ Exploring not only what machines learn, but why they learn it.
 **RESEARCH · EXPERIMENT · UNDERSTAND · BUILD**
 
 </div>
+
+<img src="./assets/vibe/wave.svg" width="100%" alt="Keep vibing, keep shipping"/>
