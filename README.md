@@ -140,7 +140,19 @@ Generated from the GitHub REST API and refreshed daily.</sub>
 
 ---
 
-## `09` // Neural Intelligence Engine
+## `09` // Live Neural Network
+
+<div align="center">
+
+<img src="./assets/neural/live-network.svg" width="100%" alt="Animated neural network with per-second epoch, loss and accuracy counters"/>
+
+</div>
+
+<sub>Signals flow through every layer and the counters tick each second on a 60 s loop. A visual simulation, not real training output.</sub>
+
+---
+
+## `10` // Neural Intelligence Engine
 
 <div align="center">
 
@@ -165,7 +177,7 @@ Generated from the GitHub REST API and refreshed daily.</sub>
 
 ---
 
-## `10` // Research Philosophy
+## `11` // Research Philosophy
 
 $$
 \theta^*=\arg\min_\theta \mathcal{L}(f_\theta(x),y)
