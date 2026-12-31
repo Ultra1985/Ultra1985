@@ -108,6 +108,14 @@ testing, and technical collaboration.
 
 <sub>Public contribution statistics retrieved from the GitHub API and refreshed daily.</sub>
 
+<div align="center">
+
+<img src="./assets/activity/contribution-heatmap.svg" width="100%" alt="Contribution heatmap for the last year"/>
+
+</div>
+
+<sub>Open-source activity spans organizations such as Apache and sktime.</sub>
+
 ---
 
 ## `07` // Computational Environment
