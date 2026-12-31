@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24">
-<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="20" x2="980"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#f0abfc"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
-<linearGradient id="s" gradientUnits="userSpaceOnUse" x1="-300" x2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1300 0" dur="4s" repeatCount="indefinite"/></linearGradient></defs>
-<line x1="20" y1="12" x2="980" y2="12" stroke="url(#g)" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
-<line x1="20" y1="12" x2="980" y2="12" stroke="url(#s)" stroke-width="2" stroke-linecap="round"/>
-<g fill="#f0abfc"><circle cx="500" cy="12" r="3.5"><animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite"/></circle></g>
-<circle cx="480" cy="12" r="2" fill="#a78bfa"/><circle cx="520" cy="12" r="2" fill="#67e8f9"/>
-</svg>
