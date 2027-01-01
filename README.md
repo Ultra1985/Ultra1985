@@ -51,7 +51,7 @@ $$
 
 <img src="./assets/playful/stats.svg" width="100%" alt="GitHub stats: repositories, merged PRs, followers, following"/>
 
-<img src="./assets/activity/contribution-heatmap.svg" width="100%" alt="Contribution heatmap for the last year"/>
+<img src="./assets/playful/garden.svg" width="100%" alt="Contribution garden, refreshed hourly"/>
 
 <sub>Stats and the contribution garden refresh daily from the GitHub API.</sub>
 
