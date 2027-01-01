@@ -53,7 +53,7 @@ $$
 
 <img src="./assets/playful/garden.svg" width="100%" alt="Contribution garden, refreshed hourly"/>
 
-<sub>Stats and the contribution garden refresh daily from the GitHub API.</sub>
+<sub>Stats refresh daily and the contribution garden refreshes hourly, from the GitHub API.</sub>
 
 <img src="./assets/playful/squiggle.svg" width="100%" alt=""/>
 

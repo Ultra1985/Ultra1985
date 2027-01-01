@@ -69,5 +69,6 @@ jobs:
             echo "No changes detected."
           else
             git commit -m "chore: update GitHub profile telemetry"
+            git pull --rebase -q
             git push
           fi

@@ -37,4 +37,5 @@ jobs:
           git add assets/playful/garden.svg
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "chore: refresh contribution garden"
+          git pull --rebase -q
           git push
